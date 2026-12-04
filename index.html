@@ -74,7 +74,9 @@ h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:.6rem}
 /* worlds */
 .worlds{display:grid;gap:.9rem;margin-top:2.2rem;grid-template-columns:repeat(2,1fr)}
 @media(min-width:720px){.worlds{grid-template-columns:repeat(4,1fr)}}
-.world{border-radius:18px;padding:1.2rem 1.1rem;min-height:120px;display:flex;flex-direction:column;justify-content:flex-end;gap:.2rem;border:1px solid rgba(255,255,255,.12);position:relative;overflow:hidden}
+.world{border-radius:18px;display:flex;flex-direction:column;border:1px solid rgba(255,255,255,.12);position:relative;overflow:hidden}
+.world img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.world .t{padding:.9rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.2rem;position:relative}
 .world h3{font-size:1.25rem}
 .world p{font-size:.86rem;color:rgba(255,255,255,.8)}
 .world::before{content:"";position:absolute;inset:auto -20% -40% auto;width:120px;height:120px;border-radius:50%;background:var(--glow);filter:blur(30px);opacity:.8}
@@ -172,14 +174,14 @@ footer a{color:var(--muted)}
     <h2>Five worlds, one thief.</h2>
     <p class="lead">Each world has its own pins, its own music and its own trouble, and Baron Crow waiting at the end.</p>
     <div class="worlds">
-      <div class="world w-kitchen"><h3>Kitchen</h3><p>Books, tubes and a tomato in the way.</p></div>
-      <div class="world w-garage"><h3>Garage</h3><p>Oil on the lane. Mind the cones.</p></div>
-      <div class="world w-garden"><h3>Garden</h3><p>Ramps, wind, and flowers that don't move.</p></div>
-      <div class="world w-pond"><h3>Pond</h3><p>A frog the size of the lane. He's asleep. Mostly.</p></div>
-      <div class="world w-rooftop"><h3>Rooftop</h3><p>Fairy lights, chimneys, the Baron's nest.</p></div>
-      <div class="world w-xmas"><span class="pill">Seasonal</span><h3>Christmas</h3><p>1 December to 6 January, snow and all.</p></div>
-      <div class="world w-cellar"><span class="pill">Beyond the nest</span><h3>The Cellar</h3><p>Dark lanes, glowing pins. Opens after the Rooftop.</p></div>
-      <div class="world w-cozy"><span class="pill">No pressure</span><h3>Cozy Lane</h3><p>No goals, no hearts. Just bowling.</p></div>
+      <div class="world w-kitchen"><img src="assets/w_kitchen.webp" alt="The Kitchen lane: checked floor and jars" loading="lazy"><div class="t"><h3>Kitchen</h3><p>Books, tubes and a tomato in the way.</p></div></div>
+      <div class="world w-garage"><img src="assets/w_garage.webp" alt="The Garage lane: cones, barrels and oil" loading="lazy"><div class="t"><h3>Garage</h3><p>Oil on the lane. Mind the cones.</p></div></div>
+      <div class="world w-garden"><img src="assets/w_garden.webp" alt="The Garden lane: gnome pins, fence and mushrooms" loading="lazy"><div class="t"><h3>Garden</h3><p>Ramps, wind, and flowers that don't move.</p></div></div>
+      <div class="world w-pond"><img src="assets/w_pond.webp" alt="The Pond lane: lily pads, reeds and frog pins" loading="lazy"><div class="t"><h3>Pond</h3><p>A frog the size of the lane. He's asleep. Mostly.</p></div></div>
+      <div class="world w-rooftop"><img src="assets/w_rooftop.webp" alt="The Rooftop lane at night: chimneys and a crow on the lane" loading="lazy"><div class="t"><h3>Rooftop</h3><p>Fairy lights, chimneys, the Baron's nest.</p></div></div>
+      <div class="world w-xmas"><img src="assets/w_christmas.webp" alt="The Christmas lane: snow, a tree and Santa-hat pins" loading="lazy"><div class="t"><span class="pill">Seasonal</span><h3>Christmas</h3><p>1 December to 6 January, snow and all.</p></div></div>
+      <div class="world w-cellar"><img src="assets/w_cellar.webp" alt="The Cellar lane: dark fog and glowing pins" loading="lazy"><div class="t"><span class="pill">Beyond the nest</span><h3>The Cellar</h3><p>Dark lanes, glowing pins. Opens after the Rooftop.</p></div></div>
+      <div class="world w-cozy"><img src="assets/w_cozy.webp" alt="Cozy Lane: the Kitchen lane with no goal" loading="lazy"><div class="t"><span class="pill">No pressure</span><h3>Cozy Lane</h3><p>No goals, no hearts. Just bowling.</p></div></div>
     </div>
   </div>
 </section>
