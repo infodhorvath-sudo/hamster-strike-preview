@@ -103,10 +103,9 @@ h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:.6rem}
 .facts dd{font-size:.95rem}
 
 /* bottom cta */
-.final{position:relative;text-align:center;padding:6rem 0;isolation:isolate}
-.final .bg{position:absolute;inset:0;z-index:-2;background:url(assets/cast.webp) center 75%/cover no-repeat}
-.final .veil{position:absolute;inset:0;z-index:-1;background:linear-gradient(to bottom,var(--night),rgba(11,22,54,.55) 40%,rgba(11,22,54,.9))}
-.final h2{text-shadow:0 2px 14px rgba(0,0,0,.7)}
+.final{text-align:center;padding:4rem 0 5rem}
+.final .art{border-radius:var(--radius);overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55);margin-bottom:2.2rem}
+.final .art img{width:100%;aspect-ratio:16/9;object-fit:cover}
 footer{padding:2rem 0 3rem;color:var(--muted);font-size:.85rem;text-align:center}
 footer a{color:var(--muted)}
 </style>
@@ -227,9 +226,8 @@ footer a{color:var(--muted)}
 </section>
 
 <section class="final">
-  <div class="bg" role="presentation"></div>
-  <div class="veil"></div>
   <div class="wrap">
+    <div class="art"><img src="assets/cast.webp" alt="The cast: Pip on his ball, Baron Crow on the chimney, the little crows and the Pond Frog on a rooftop lane" loading="lazy"></div>
     <h2>Pip is waiting on the lane.</h2>
     <p class="sub">Nothing to install. Works on the phone in your hand.</p>
     <a class="cta" href="play/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> Play now</a>
