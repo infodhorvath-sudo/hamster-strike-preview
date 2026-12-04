@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+    <title>Hamster Strike</title>
+    <link rel="icon" href="favicon.png" />
+    <script type="module" crossorigin src="./assets/index-CZjxaj9M.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C69DJffV.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="hud">
+      <div class="row">
+        <div id="frame"></div>
+        <div id="lives"></div>
+      </div>
+      <div id="score">0</div>
+      <div id="target"></div>
+      <div id="rolls"></div>
+      <div id="wind"></div>
+    </div>
+    <button id="mapBtn"></button>
+    <button id="soundBtn" aria-label="Sounds"></button>
+    <button id="musicBtn" aria-label="Music"></button>
+    <div id="hint">Flick up to bowl<br /><small>keep dragging to steer the hamster</small></div>
+    <div id="fx"></div>
+    <div id="guide" class="hidden"><svg id="gWay" class="way"></svg><b></b><i></i><svg viewBox="-12 -4 124 150" width="80" height="97"><defs><linearGradient id="gG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#ddd3ec"/></linearGradient><linearGradient id="gC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7d5c"/><stop offset="1" stop-color="#e2502f"/></linearGradient></defs><g transform="rotate(-12 50 4)" stroke="#2b1f3a" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"><path fill="url(#gG)" d="M40 74V16Q40 4 50 4Q60 4 60 16V74Z"/><path fill="url(#gG)" d="M41 56Q28 58 28 74L30 100Q32 120 52 121H68Q86 120 88 104L89 93Q96 86 91 78Q97 70 91 63Q95 50 82 49Q72 47 63 53Z"/><path fill="none" d="M90 63Q80 67 69 62M91 78Q82 82 71 78M88 93Q80 96 72 92"/><path fill="url(#gG)" d="M29 83Q22 75 30 70Q37 66 44 74L57 89Q62 96 56 101Q50 105 44 99Z"/><path fill="url(#gC)" d="M37 116H83V133Q83 139 77 139H43Q37 139 37 133Z"/><path fill="none" stroke="#fff6e0" stroke-width="3.5" d="M41 127H79" opacity=".8"/><path fill="none" stroke="#fff" stroke-width="4" d="M45 13V40M33 66Q35 61 40 60" opacity=".95"/><path fill="none" stroke="#c9bcdd" stroke-width="3.5" d="M80 108Q74 116 62 116" opacity=".9"/></g></svg></div>
+    <div id="bark"></div>
+    <div id="face"></div>
+    <div id="pouch"></div>
+    <div id="purse" class="hidden"></div>
+    <div id="pick" class="hidden">
+      <h2>Pick an upgrade</h2>
+      <div id="cards"></div>
+    </div>
+    <div id="cal" class="hidden"><div id="calSheet"><h2>Gift calendar</h2><p id="calSub">A gift every day you come. A day missed loses nothing.</p><div id="calGrid"></div><p id="calToday"></p><button id="calGo" class="btn">Take today's gift</button></div><div id="calWin" class="hidden"></div></div>
+    <div id="rush"></div>
+    <div id="lesson" class="hidden"></div>
+    <div id="over" class="hidden">
+      <img id="overPip" class="hidden" alt="" />
+      <h1 id="overTitle"></h1>
+      <p id="overStars"></p>
+      <div id="haul"></div>
+      <p id="overReward"></p>
+      <p id="overCrow"></p>
+      <div id="overLoot"></div>
+      <div id="goal"><div id="goalBar"></div><span id="goalText"></span></div>
+      <button id="again" class="btn"></button>
+      <button id="share" class="btn ghost hidden"></button>
+      <button id="toMap" class="btn ghost">Map</button>
+    </div>
+    <div id="map" class="hidden">
+      <div id="mapHead"><div><h1>Hamster<br />Strike</h1><p id="rank"></p><p id="promise">Play as long as you like.</p></div><div id="jar"></div></div>
+      <div id="mapBar"><button id="bookBtn" class="btn ghost"></button><button id="cozyBtn" class="btn ghost"></button><button id="dailyBtn" class="btn ghost"></button><button id="sunBtn" class="btn ghost"></button></div>
+    </div>
+    <div id="burrow" class="hidden">
+      <div id="burrowTop"><button id="burrowBack" class="btn ghost"></button><div id="burrowName"></div><div id="burrowJar"></div><div id="tryBar" class="hidden"></div></div>
+      <div id="burrowPanel"><div id="tabs"></div><div id="tabBody"></div></div>
+    </div>
+    <div id="story" class="hidden">
+      <div id="storyTop"><p id="story1"></p><p id="story3"></p></div>
+      <div id="nameCard">
+        <label for="nameFirst">Name your hamster</label>
+        <input id="nameFirst" maxlength="12" autocomplete="off" spellcheck="false" />
+        <button id="storyGo" class="btn">Go get them</button>
+      </div>
+    </div>
+    <div id="start"><img src="poster.webp" alt="Hamster Strike" /><i id="startShine"></i><div id="startAir"></div><button id="startGo" class="btn"><i class="glint"></i><svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#2B1F3A"/><path d="M19 14.500l15 9.500-15 9.500z" fill="#FFF6E0" stroke="#FFF6E0" stroke-width="3" stroke-linejoin="round"/></svg><b>PLAY</b><em></em><em></em><em></em></button></div>
+    <video id="film" class="hidden" playsinline muted preload="none"></video>
+    <button id="skipFilm" class="hidden">Skip ›</button>
+  </body>
+</html>
