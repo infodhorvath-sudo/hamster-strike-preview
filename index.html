@@ -50,6 +50,9 @@ h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:.6rem}
 
 /* loop + shots */
 .showcase{display:grid;grid-template-columns:1fr;gap:1.2rem;margin-top:2.2rem}
+.left{display:grid;gap:1.2rem}
+.phone{width:min(62%,300px);margin:0 auto;aspect-ratio:9/16;border-radius:34px;padding:10px;background:#0a0f22;box-shadow:0 24px 60px rgba(0,0,0,.55),inset 0 0 0 2px rgba(255,255,255,.08)}
+.phone video{width:100%;height:100%;object-fit:cover;border-radius:26px;display:block}
 .loop{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.5);aspect-ratio:1;background:#000}
 .loop video{width:100%;height:100%;object-fit:cover}
 .shots{display:grid;gap:1rem}
@@ -136,7 +139,10 @@ footer a{color:var(--muted)}
     <h2>Flick. Steer. Strike.</h2>
     <p class="lead">Every picture below is taken from the game itself.</p>
     <div class="showcase">
-      <div class="loop"><video src="assets/loop.mp4" autoplay muted loop playsinline aria-label="Five seconds of play: a throw, steering, and a strike"></video></div>
+      <div class="left">
+        <div class="loop"><video src="assets/loop.mp4" autoplay muted loop playsinline aria-label="Five seconds of play: a throw, steering, and a strike"></video></div>
+        <div class="phone"><video src="assets/cards.mp4" autoplay muted loop playsinline aria-label="The results screen on a phone: the pack bursts, the cards are dealt, the legendary one comes forward"></video></div>
+      </div>
       <div class="shots">
         <figure class="shot"><img src="assets/shot1.webp" alt="Aiming on the Kitchen lane: the arrow, the goal bar, and the item pouch" loading="lazy"><figcaption>Kitchen, frame 1: drag to aim, flick to throw.</figcaption></figure>
         <figure class="shot"><img src="assets/shot2.webp" alt="STRIKE! with the frame's score board and confetti" loading="lazy"><figcaption>Strikes and spares multiply the frame.</figcaption></figure>
